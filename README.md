@@ -1,0 +1,2 @@
+# Bug-Lifecycle-tracking-form-built-using-React-Hooks-
+EMS System – Bug Lifecycle Form A simple Bug Lifecycle tracking form built using **React Hooks** and modern UI components. Features Bug reporting form Date selection Category selection Severity tracking Priority tracking Bug summary Bug description Clean UI layout Project Screenshot Technologies Used React.js JavaScript React Hooks UI Components
